@@ -1,6 +1,6 @@
 ![](https://user-images.githubusercontent.com/5727310/33534764-f27f235c-d8ec-11e7-80ea-8052b43bcf8d.png)
 
-nFramework actor 를 구성하는 단계는 다음과 같다.
+nFramework actor 시스템을 구성하는 단계는 다음과 같다.
 
 1. 메인 시스템을 실행하여 MEB actor 를 생성한다. actor 생성 시 반환되는 ActorRef 는 고정값으로 가정한다. (actor name 'MEB')
 
