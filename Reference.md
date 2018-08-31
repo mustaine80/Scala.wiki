@@ -1,1 +1,1 @@
-1. [original pub](https://github.com/awantik/scala-programming/blob/master/Manning%20Functional%20Programming%20in%20Scala%20(2015).pdf)
+1. [Functional Programming in SCALA](https://github.com/awantik/scala-programming/blob/master/Manning%20Functional%20Programming%20in%20Scala%20(2015).pdf)
